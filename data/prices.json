@@ -1,20 +1,24 @@
 {
   "failures": {
     "best4070": {
-      "last_failure_at": "2026-12-06T03:17:56Z",
+      "last_failure_at": "2026-12-06T13:35:46Z",
       "reason": "403 Client Error: Forbidden for url: https://www.newegg.ca/p/pl?N=100007708+601432392"
     },
     "best5070": {
-      "last_failure_at": "2026-12-06T03:17:56Z",
+      "last_failure_at": "2026-12-06T13:35:46Z",
       "reason": "No qualifying direct retailer quote"
     },
     "c4000": {
-      "last_failure_at": "2026-12-06T03:17:56Z",
+      "last_failure_at": "2026-12-06T13:35:46Z",
       "reason": "Product title missing; refusing unsafe price extraction"
     },
     "mlg": {
-      "last_failure_at": "2026-12-06T03:17:56Z",
+      "last_failure_at": "2026-12-06T13:35:46Z",
       "reason": "404 Client Error: Not Found for url: https://www.memoryexpress.com/Products/MX00135516"
+    },
+    "rx9850": {
+      "last_failure_at": "2026-12-06T13:35:46Z",
+      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
     }
   },
   "history": {
@@ -795,7 +799,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 529.98,
+        "price": 619.99,
         "product": "AMD Ryzen 7 9800X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.2GHz boost, DDR5, PCIe 5.0, 100-100001084WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/264908/amd-ryzen-7-9800x3d-8-core-4nm-am5-104mb-cache-120w-zen-5-cpu-100-100001084wof.html"
       }
@@ -1191,7 +1195,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 899.99,
+        "price": 1299.99,
         "product": "SAPPHIRE PULSE AMD RADEON RX 9060 XT GAMING OC 16GB  GDDR6 DUAL HDMI / DP GRAPHICS CARD 11350-03-20G",
         "url": "https://www.canadacomputers.com/en/powered-by-amd/273994/sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-11350-03-20g.html"
       }
@@ -1367,7 +1371,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 399.99,
+        "price": 539.99,
         "product": "Intel Core i7-14700K Desktop Processor 20 cores (8P+12E) 33M Cache, up to 5.6 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed B",
         "url": "https://www.canadacomputers.com/en/intel-desktop-processors/244465/intel-core-i7-14700k-desktop-processor-20-cores-8p-12e-lga1700-bx8071514700k.html"
       }
@@ -1543,7 +1547,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 599.98,
+        "price": 649.98,
         "product": "AMD Ryzen 5 9600X CPU + GIGABYTE B650 EAGLE AX Motherboard + KLEVV FIT V 16GB DDR5 5600MHz CL30 RAM",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html"
       }
@@ -1587,7 +1591,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 1299.97,
+        "price": 1349.97,
         "product": "AMD R7 7800X3D CPU + GIGABYTE B650 EAGLE AX Motherboard + T-Force 32GB D5 6000MHz CL30 RAM",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/267277/amd-r7-7800x3d-cpu-gigabyte-b650-eagle-ax-motherboard-t-force-32gb-d5-6000mhz-cl30-ram.html"
       }
@@ -2163,7 +2167,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 469.99,
+        "price": 519.98,
         "product": "AMD Ryzen 7 7800X3D 8-Core/16-Thread 5nm 104MB Cache 120W ZEN 4 Processor | Socket AM5 5.0GHz boost, DDR5, PCIe 5.0, 100-100000910WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/235997/amd-ryzen-7-7800x3d-8-core-16-thread-5nm-104mb-cache-120w-zen-4-cpu-100-100000910wof.html"
       }
@@ -2207,7 +2211,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 249.99,
+        "price": 279.98,
         "product": "AMD Ryzen 5 9600X 6-Core/12Thread 4nm ZEN 5 Processor | Socket AM5 3.9GHz base, 5.4GHz boost, 65W 100-100001405WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/258318/amd-ryzen-5-9600x-6-core-12thread-4nm-zen-5-cpu-100-100001405wof.html"
       }
@@ -2251,7 +2255,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 359.99,
+        "price": 519.0,
         "product": "AMD Ryzen 7 9700X 8-Core/16Thread 4nm ZEN 5 Processor | Socket AM5 3.8GHz base, 5.5GHz boost, 65W 100-100001404WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/258320/amd-ryzen-7-9700x-8-core-16thread-4nm-zen-5-cpu-100-100001404wof.html"
       }
@@ -2339,7 +2343,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 799.98,
+        "price": 999.0,
         "product": "AMD Ryzen 9 9950X3D 16-Core/32Thread 4nm ZEN 5 Processor 144MB Cache Socket AM5 4.3GHz base, 5.7GHz boost, 170W 100-100000719WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/267978/amd-ryzen-9-9950x3d-16-core-32thread-4nm-zen-5-cpu-100-100000719wof.html"
       }
@@ -2559,7 +2563,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 369.99,
+        "price": 479.99,
         "product": "Intel Core Ultra 7 265K Desktop Processor 20 cores (8P+12E), up to 5.5 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768265K",
         "url": "https://www.canadacomputers.com/en/intel-desktop-processors/263477/intel-core-ultra-7-265k-desktop-processor-20-cores-8p-12e-lga1851-bx80768265k.html"
       }
@@ -2603,7 +2607,7 @@
       },
       {
         "date": "2026-12-06",
-        "price": 229.99,
+        "price": 289.99,
         "product": "Intel Core Ultra 5 245K Desktop Processor 14 cores (6P+8E), up to 5.2 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768245K",
         "url": "https://www.canadacomputers.com/en/intel-desktop-processors/263479/intel-core-ultra-5-245k-desktop-processor-14-cores-6p-8e-lga1851-bx80768245k.html"
       }
@@ -2788,7 +2792,7 @@
   "items": {
     "a750": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2801,7 +2805,7 @@
     },
     "a850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2814,7 +2818,7 @@
     },
     "ag400": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2827,7 +2831,7 @@
     },
     "ag620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2840,7 +2844,7 @@
     },
     "air903": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2853,7 +2857,7 @@
     },
     "b650": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2866,7 +2870,7 @@
     },
     "b760": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2879,7 +2883,7 @@
     },
     "b850m": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2892,7 +2896,7 @@
     },
     "b850t": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2917,7 +2921,7 @@
     },
     "best9070": {
       "basis": "lowest_in_stock_variant",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2930,7 +2934,7 @@
     },
     "board": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2943,7 +2947,7 @@
     },
     "case3500": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2956,7 +2960,7 @@
     },
     "caseframe": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2969,7 +2973,7 @@
     },
     "ch": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -2982,11 +2986,11 @@
     },
     "cpu": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 529.98,
+      "price": 619.99,
       "product": "AMD Ryzen 7 9800X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.2GHz boost, DDR5, PCIe 5.0, 100-100001084WOF",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -2995,7 +2999,7 @@
     },
     "ddr4": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3008,7 +3012,7 @@
     },
     "ddr4s": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3021,7 +3025,7 @@
     },
     "dual620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3034,7 +3038,7 @@
     },
     "fit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3047,7 +3051,7 @@
     },
     "g5060ti": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3060,7 +3064,7 @@
     },
     "g5070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3073,7 +3077,7 @@
     },
     "g5070v": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3086,7 +3090,7 @@
     },
     "g5080": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3099,11 +3103,11 @@
     },
     "g9060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 899.99,
+      "price": 1299.99,
       "product": "SAPPHIRE PULSE AMD RADEON RX 9060 XT GAMING OC 16GB  GDDR6 DUAL HDMI / DP GRAPHICS CARD 11350-03-20G",
       "shop": "Canada Computers",
       "stock": "out_of_stock",
@@ -3112,7 +3116,7 @@
     },
     "g9070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3125,7 +3129,7 @@
     },
     "h5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3138,7 +3142,7 @@
     },
     "i144": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3151,11 +3155,11 @@
     },
     "i147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 399.99,
+      "price": 539.99,
       "product": "Intel Core i7-14700K Desktop Processor 20 cores (8P+12E) 33M Cache, up to 5.6 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed B",
       "shop": "Canada Computers",
       "stock": "out_of_stock",
@@ -3164,7 +3168,7 @@
     },
     "kit": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3177,7 +3181,7 @@
     },
     "kit144": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3190,7 +3194,7 @@
     },
     "kit147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3203,11 +3207,11 @@
     },
     "kit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 599.98,
+      "price": 649.98,
       "product": "AMD Ryzen 5 9600X CPU + GIGABYTE B650 EAGLE AX Motherboard + KLEVV FIT V 16GB DDR5 5600MHz CL30 RAM",
       "shop": "Canada Computers",
       "stock": "out_of_stock",
@@ -3216,11 +3220,11 @@
     },
     "kit7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 1299.97,
+      "price": 1349.97,
       "product": "AMD R7 7800X3D CPU + GIGABYTE B650 EAGLE AX Motherboard + T-Force 32GB D5 6000MHz CL30 RAM",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -3229,7 +3233,7 @@
     },
     "kit9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3255,7 +3259,7 @@
     },
     "nv3a": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3268,7 +3272,7 @@
     },
     "nv3b": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3281,7 +3285,7 @@
     },
     "pny4070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "price": 1280.99,
@@ -3293,7 +3297,7 @@
     },
     "pure1000": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3306,7 +3310,7 @@
     },
     "ram": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3319,7 +3323,7 @@
     },
     "ram64": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3332,7 +3336,7 @@
     },
     "rm1000x": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3345,7 +3349,7 @@
     },
     "rme": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3371,11 +3375,11 @@
     },
     "ry7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 469.99,
+      "price": 519.98,
       "product": "AMD Ryzen 7 7800X3D 8-Core/16-Thread 5nm 104MB Cache 120W ZEN 4 Processor | Socket AM5 5.0GHz boost, DDR5, PCIe 5.0, 100-100000910WOF",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -3384,11 +3388,11 @@
     },
     "ry9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 249.99,
+      "price": 279.98,
       "product": "AMD Ryzen 5 9600X 6-Core/12Thread 4nm ZEN 5 Processor | Socket AM5 3.9GHz base, 5.4GHz boost, 65W 100-100001405WOF",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -3397,11 +3401,11 @@
     },
     "ry9700": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 359.99,
+      "price": 519.0,
       "product": "AMD Ryzen 7 9700X 8-Core/16Thread 4nm ZEN 5 Processor | Socket AM5 3.8GHz base, 5.5GHz boost, 65W 100-100001404WOF",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -3410,7 +3414,7 @@
     },
     "ry9900": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3423,11 +3427,11 @@
     },
     "ry9950": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 799.98,
+      "price": 999.0,
       "product": "AMD Ryzen 9 9950X3D 16-Core/32Thread 4nm ZEN 5 Processor 144MB Cache Socket AM5 4.3GHz base, 5.7GHz boost, 170W 100-100000719WOF",
       "shop": "Canada Computers",
       "stock": "out_of_stock",
@@ -3436,7 +3440,7 @@
     },
     "s5060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3449,7 +3453,7 @@
     },
     "sn850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3462,7 +3466,7 @@
     },
     "ssd2": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3475,7 +3479,7 @@
     },
     "ssd990": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3488,11 +3492,11 @@
     },
     "ultra": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 369.99,
+      "price": 479.99,
       "product": "Intel Core Ultra 7 265K Desktop Processor 20 cores (8P+12E), up to 5.5 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768265K",
       "shop": "Canada Computers",
       "stock": "out_of_stock",
@@ -3501,11 +3505,11 @@
     },
     "ultra5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 229.99,
+      "price": 289.99,
       "product": "Intel Core Ultra 5 245K Desktop Processor 14 cores (6P+8E), up to 5.2 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768245K",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -3514,7 +3518,7 @@
     },
     "vulcan": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3527,7 +3531,7 @@
     },
     "win": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3540,7 +3544,7 @@
     },
     "x870": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3553,7 +3557,7 @@
     },
     "z890": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-06T03:17:56Z",
+      "checked_at": "2026-12-06T13:35:46Z",
       "currency": "CAD",
       "date": "2026-12-06",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3565,12 +3569,12 @@
       "url": "https://www.canadacomputers.com/en/intel-motherboards/264268/msi-pro-z890-s-wifi-intel-z890-atx-lga-1851-motherboard-pro-z890-s-wifi.html"
     }
   },
-  "last_run_at": "2026-12-06T03:17:56Z",
-  "last_successful_run_at": "2026-12-06T03:17:56Z",
+  "last_run_at": "2026-12-06T13:35:46Z",
+  "last_successful_run_at": "2026-12-06T13:35:46Z",
   "run_summary": {
     "attempted": 62,
-    "failed": 4,
-    "successful": 58
+    "failed": 5,
+    "successful": 57
   },
   "schema": "canbuild-live.v1"
 }
