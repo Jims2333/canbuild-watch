@@ -1,136 +1,24 @@
 {
   "failures": {
-    "a750": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ag400": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ag620": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "b650": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "b760": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "b850t": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
     "best4070": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
+      "last_failure_at": "2026-12-08T18:36:52Z",
       "reason": "403 Client Error: Forbidden for url: https://www.newegg.ca/p/pl?N=100007708+601432392"
     },
     "best5070": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
+      "last_failure_at": "2026-12-08T18:36:52Z",
       "reason": "No qualifying direct retailer quote"
-    },
-    "best9070": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "No qualifying direct retailer quote"
-    },
-    "board": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
     },
     "c4000": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
+      "last_failure_at": "2026-12-08T18:36:52Z",
+      "reason": "Product title missing; refusing unsafe price extraction"
     },
-    "caseframe": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ddr4": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ddr4s": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "fit16": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "i144": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "i147": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "kit": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
+    "kit144": {
+      "last_failure_at": "2026-12-08T18:36:52Z",
+      "reason": "Suspicious price jump 129.99 -> 1099.0; keeping earlier observation"
     },
     "mlg": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
+      "last_failure_at": "2026-12-08T18:36:52Z",
       "reason": "404 Client Error: Not Found for url: https://www.memoryexpress.com/Products/MX00135516"
-    },
-    "ram": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "No qualifying direct retailer quote"
-    },
-    "ram64": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "rm1000x": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "rme": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "No qualifying direct retailer quote"
-    },
-    "rx9850": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ry7800": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ry9700": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ry9900": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ry9950": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "s5060": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "ultra": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "vulcan": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "x870": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
-    },
-    "z890": {
-      "last_failure_at": "2026-12-08T05:06:36Z",
-      "reason": "HTTPSConnectionPool(host='www.canadacomputers.com', port=443): Read timed out. (read timeout=18)"
     }
   },
   "history": {
@@ -179,6 +67,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 164.99,
+        "product": "MSI MAG A750GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
+        "url": "https://www.canadacomputers.com/en/power-supplies/241562/msi-mag-a750gl-pcie5-fully-modular-compact-80-gold-power-supply-mag-a750gl-pcie5.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 164.99,
         "product": "MSI MAG A750GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
         "url": "https://www.canadacomputers.com/en/power-supplies/241562/msi-mag-a750gl-pcie5-fully-modular-compact-80-gold-power-supply-mag-a750gl-pcie5.html"
@@ -288,6 +182,12 @@
         "price": 36.99,
         "product": "DeepCool AG400 G2 PLUS CPU Air Cooler Black (R-AG400-BKNPMG2-G-1)",
         "url": "https://www.canadacomputers.com/en/cpu-air-coolers/288114/deepcool-ag400-g2-plus-cpu-air-cooler-black-r-ag400-bknpmg2-g-1.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 36.99,
+        "product": "DeepCool AG400 G2 PLUS CPU Air Cooler Black (R-AG400-BKNPMG2-G-1)",
+        "url": "https://www.canadacomputers.com/en/cpu-air-coolers/288114/deepcool-ag400-g2-plus-cpu-air-cooler-black-r-ag400-bknpmg2-g-1.html"
       }
     ],
     "ag620": [
@@ -335,6 +235,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 79.99,
+        "product": "DeepCool AK620 G2 CPU Air Cooler Black (R-AK620G2-BKNNMN-GJD)",
+        "url": "https://www.canadacomputers.com/en/cpu-air-coolers/285861/deepcool-ak620-g2-cpu-air-cooler-black-r-ak620g2-bknnmn-gjd.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 79.99,
         "product": "DeepCool AK620 G2 CPU Air Cooler Black (R-AK620G2-BKNNMN-GJD)",
         "url": "https://www.canadacomputers.com/en/cpu-air-coolers/285861/deepcool-ak620-g2-cpu-air-cooler-black-r-ak620g2-bknnmn-gjd.html"
@@ -486,6 +392,12 @@
         "price": 209.99,
         "product": "GIGABYTE B650 EAGLE AX AM5 LGA 1718 AMD B650 ATX , DDR5 Triple M.2, PCIe 5.0, USB 3.2 Gen2x2 Type-C, AMD Wi-Fi 6E, Realtek GbE LAN",
         "url": "https://www.canadacomputers.com/en/amd-motherboards/251754/gigabyte-b650-eagle-ax-am5-lga-1718-amd-b650-atx-ddr5-triple-m-2-b650-eagle-ax.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 209.99,
+        "product": "GIGABYTE B650 EAGLE AX AM5 LGA 1718 AMD B650 ATX , DDR5 Triple M.2, PCIe 5.0, USB 3.2 Gen2x2 Type-C, AMD Wi-Fi 6E, Realtek GbE LAN",
+        "url": "https://www.canadacomputers.com/en/amd-motherboards/251754/gigabyte-b650-eagle-ax-am5-lga-1718-amd-b650-atx-ddr5-triple-m-2-b650-eagle-ax.html"
       }
     ],
     "b760": [
@@ -533,6 +445,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 164.99,
+        "product": "ASUS B760M-AYW WIFI D4 II Intel B760 LGA 1700 DDR4 Micro ATX 2 Wi-Fi 6 Motherboard",
+        "url": "https://www.canadacomputers.com/en/intel-motherboards/281798/asus-b760m-ayw-wifi-d4-ii-intel-lga-1700-micro-atxmotherboard-b760m-ayw-wifi-d4-ii.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 164.99,
         "product": "ASUS B760M-AYW WIFI D4 II Intel B760 LGA 1700 DDR4 Micro ATX 2 Wi-Fi 6 Motherboard",
         "url": "https://www.canadacomputers.com/en/intel-motherboards/281798/asus-b760m-ayw-wifi-d4-ii-intel-lga-1700-micro-atxmotherboard-b760m-ayw-wifi-d4-ii.html"
@@ -639,6 +557,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 329.99,
+        "product": "ASUS TUF GAMING B850-E WIFI AMD B850 AM5 DDR5 ATX 3x M.2 Wi-Fi 6E",
+        "url": "https://www.canadacomputers.com/en/amd-motherboards/274367/asus-tuf-gaming-b850-e-wifi-amd-b850-am5-ddr5-atx-wi-fi-6e-tuf-gaming-b850-e-wifi.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 329.99,
         "product": "ASUS TUF GAMING B850-E WIFI AMD B850 AM5 DDR5 ATX 3x M.2 Wi-Fi 6E",
         "url": "https://www.canadacomputers.com/en/amd-motherboards/274367/asus-tuf-gaming-b850-e-wifi-amd-b850-am5-ddr5-atx-wi-fi-6e-tuf-gaming-b850-e-wifi.html"
@@ -754,6 +678,12 @@
         "price": 1809.99,
         "product": "SAPPHIRE PULSE AMD RADEON RX 9070 XT 16GB GDDR6  GRAPHICS CARD OC 11348-03-20G",
         "url": "https://www.canadacomputers.com/en/powered-by-amd/269139/sapphire-pulse-amd-radeon-rx-9070-xt-16gb-gddr6-11348-03-20g.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 1809.99,
+        "product": "SAPPHIRE PULSE AMD RADEON RX 9070 XT 16GB GDDR6  GRAPHICS CARD OC 11348-03-20G",
+        "url": "https://www.canadacomputers.com/en/powered-by-amd/269139/sapphire-pulse-amd-radeon-rx-9070-xt-16gb-gddr6-11348-03-20g.html"
       }
     ],
     "board": [
@@ -801,6 +731,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 259.99,
+        "product": "GIGABYTE B850 EAGLE WIFI6E AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 3x M.2, PCIe 5.0, USB-C, WIFI6E, 1GbE LAN, EZ-Latch, 5-Year Warranty",
+        "url": "https://www.canadacomputers.com/en/amd-motherboards/267132/gigabyte-b850-eagle-wifi6e-amd-am5-lga-1718-motherboard-atx-ddr5-b850-eagle-wifi6e.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 259.99,
         "product": "GIGABYTE B850 EAGLE WIFI6E AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 3x M.2, PCIe 5.0, USB-C, WIFI6E, 1GbE LAN, EZ-Latch, 5-Year Warranty",
         "url": "https://www.canadacomputers.com/en/amd-motherboards/267132/gigabyte-b850-eagle-wifi6e-amd-am5-lga-1718-motherboard-atx-ddr5-b850-eagle-wifi6e.html"
@@ -907,6 +843,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 139.99,
+        "product": "CORSAIR FRAME 4000D RS Window Mid Tower Black (CC-9011312-WW)",
+        "url": "https://www.canadacomputers.com/en/mid-tower-cases/267139/corsair-frame-4000d-rs-black-cc-9011312-ww.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 139.99,
         "product": "CORSAIR FRAME 4000D RS Window Mid Tower Black (CC-9011312-WW)",
         "url": "https://www.canadacomputers.com/en/mid-tower-cases/267139/corsair-frame-4000d-rs-black-cc-9011312-ww.html"
@@ -1090,6 +1032,12 @@
         "price": 389.99,
         "product": "CORSAIR VENGEANCE LPX 32GB (2x16GB) DDR4 3200MHz CL16 1.35V UDIMM - Desktop Memory - Black (CMK32GX4M2E3200C16)",
         "url": "https://www.canadacomputers.com/en/desktop-memory/183957/corsair-vengeance-lpx-32gb-2x16gb-ddr4-3200mhz-cl16-udimm-cmk32gx4m2e3200c16.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 389.99,
+        "product": "CORSAIR VENGEANCE LPX 32GB (2x16GB) DDR4 3200MHz CL16 1.35V UDIMM - Desktop Memory - Black (CMK32GX4M2E3200C16)",
+        "url": "https://www.canadacomputers.com/en/desktop-memory/183957/corsair-vengeance-lpx-32gb-2x16gb-ddr4-3200mhz-cl16-udimm-cmk32gx4m2e3200c16.html"
       }
     ],
     "ddr4s": [
@@ -1137,6 +1085,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 189.99,
+        "product": "KLEVV BOLT X 16GB (2x8GB) DDR4 3200MHz CL16 1.35V UDIMM - Desktop Memory - Black (KD48GU880-32A160U)",
+        "url": "https://www.canadacomputers.com/en/desktop-memory/289600/klevv-bolt-x-16gb-2x8gb-ddr4-3200mhz-cl16-udimm-kd48gu880-32a160u.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 189.99,
         "product": "KLEVV BOLT X 16GB (2x8GB) DDR4 3200MHz CL16 1.35V UDIMM - Desktop Memory - Black (KD48GU880-32A160U)",
         "url": "https://www.canadacomputers.com/en/desktop-memory/289600/klevv-bolt-x-16gb-2x8gb-ddr4-3200mhz-cl16-udimm-kd48gu880-32a160u.html"
@@ -1243,6 +1197,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 334.99,
+        "product": "KLEVV FIT V 16GB (1x16GB) DDR5 5600MHz CL30 1.25V UDIMM AMD EXPO - Desktop Memory - Black (KD5AGU880-56K300K)",
+        "url": "https://www.canadacomputers.com/en/desktop-memory/293191/klevv-fit-v-16gb-1x16gb-ddr5-5600mhz-cl30-udimm-kd5agu880-56k300k.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 334.99,
         "product": "KLEVV FIT V 16GB (1x16GB) DDR5 5600MHz CL30 1.25V UDIMM AMD EXPO - Desktop Memory - Black (KD5AGU880-56K300K)",
         "url": "https://www.canadacomputers.com/en/desktop-memory/293191/klevv-fit-v-16gb-1x16gb-ddr5-5600mhz-cl30-udimm-kd5agu880-56k300k.html"
@@ -1688,6 +1648,12 @@
         "price": 259.0,
         "product": "Intel Core i5-14400 Desktop Processor 10 Cores (6P+4E) 20MB Cache, Up to 4.7GHz, 65W, LGA1700 700 & 600 Chipset, DDR5&4, 14th Gen Boxed (BX8071514400)",
         "url": "https://www.canadacomputers.com/en/intel-desktop-processors/251587/intel-core-i5-14400-desktop-processor-10-cores-6p-4e-lga1700-bx8071514400.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 259.0,
+        "product": "Intel Core i5-14400 Desktop Processor 10 Cores (6P+4E) 20MB Cache, Up to 4.7GHz, 65W, LGA1700 700 & 600 Chipset, DDR5&4, 14th Gen Boxed (BX8071514400)",
+        "url": "https://www.canadacomputers.com/en/intel-desktop-processors/251587/intel-core-i5-14400-desktop-processor-10-cores-6p-4e-lga1700-bx8071514400.html"
       }
     ],
     "i147": [
@@ -1738,6 +1704,12 @@
         "price": 539.99,
         "product": "Intel Core i7-14700K Desktop Processor 20 cores (8P+12E) 33M Cache, up to 5.6 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed B",
         "url": "https://www.canadacomputers.com/en/intel-desktop-processors/244465/intel-core-i7-14700k-desktop-processor-20-cores-8p-12e-lga1700-bx8071514700k.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 539.99,
+        "product": "Intel Core i7-14700K Desktop Processor 20 cores (8P+12E) 33M Cache, up to 5.6 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed B",
+        "url": "https://www.canadacomputers.com/en/intel-desktop-processors/244465/intel-core-i7-14700k-desktop-processor-20-cores-8p-12e-lga1700-bx8071514700k.html"
       }
     ],
     "kit": [
@@ -1785,6 +1757,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 1499.98,
+        "product": "AMD Ryzen 7 9800X3D CPU + ASUS TUF GAMING B850-E WIFI Motherboard + T-Force 32GB D5 6000MHz CL30 RAM",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/283326/amd-ryzen-7-9800x3d-cpu-asus-tuf-gaming-b850-e-wifi-motherboard-t-force-32gb-d5-6000mhz-cl30-ram.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 1499.98,
         "product": "AMD Ryzen 7 9800X3D CPU + ASUS TUF GAMING B850-E WIFI Motherboard + T-Force 32GB D5 6000MHz CL30 RAM",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/283326/amd-ryzen-7-9800x3d-cpu-asus-tuf-gaming-b850-e-wifi-motherboard-t-force-32gb-d5-6000mhz-cl30-ram.html"
@@ -2416,6 +2394,12 @@
         "price": 1089.99,
         "product": "G.SKILL Trident Z5 Neo RGB 32GB (2x16GB) DDR5 6000MHz CL30 1.35V UDIMM INTEL XMP,AMD EXPO - Desktop Memory - Black (F5-6000J3038F16GX2-TZ5NR)",
         "url": "https://www.canadacomputers.com/en/desktop-memory/227127/g-skill-trident-z5-neo-rgb-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-f5-6000j3038f16gx2-tz5nr.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 1089.99,
+        "product": "G.SKILL Trident Z5 Neo RGB 32GB (2x16GB) DDR5 6000MHz CL30 1.35V UDIMM INTEL XMP,AMD EXPO - Desktop Memory - Black (F5-6000J3038F16GX2-TZ5NR)",
+        "url": "https://www.canadacomputers.com/en/desktop-memory/227127/g-skill-trident-z5-neo-rgb-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-f5-6000j3038f16gx2-tz5nr.html"
       }
     ],
     "ram64": [
@@ -2466,6 +2450,12 @@
         "price": 1469.99,
         "product": "KLEVV CRAS V RGB 64GB (2x32GB) DDR5 6000MHz CL30 1.35V UDIMM INTEL XMP,AMD EXPO - Desktop Memory - Black (KD5BGUA80-60A300G)",
         "url": "https://www.canadacomputers.com/en/desktop-memory/289603/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-udimm-kd5bgua80-60a300g.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 1469.99,
+        "product": "KLEVV CRAS V RGB 64GB (2x32GB) DDR5 6000MHz CL30 1.35V UDIMM INTEL XMP,AMD EXPO - Desktop Memory - Black (KD5BGUA80-60A300G)",
+        "url": "https://www.canadacomputers.com/en/desktop-memory/289603/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-udimm-kd5bgua80-60a300g.html"
       }
     ],
     "rm1000x": [
@@ -2507,6 +2497,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 264.99,
+        "product": "CORSAIR RMx Series RM1000x (2024) 80+ Gold Fully Modular Low-Noise ATX Power Supply, ATX 3.1 Compatible",
+        "url": "https://www.canadacomputers.com/en/power-supplies/263829/corsair-rmx-series-rm1000x-cp-9020271-na.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 264.99,
         "product": "CORSAIR RMx Series RM1000x (2024) 80+ Gold Fully Modular Low-Noise ATX Power Supply, ATX 3.1 Compatible",
         "url": "https://www.canadacomputers.com/en/power-supplies/263829/corsair-rmx-series-rm1000x-cp-9020271-na.html"
@@ -2578,6 +2574,12 @@
         "price": 184.99,
         "product": "CORSAIR RMe Series RM850e Fully Modular Low-Noise ATX Power Supply Black",
         "url": "https://www.canadacomputers.com/en/power-supplies/266815/corsair-corsair-rm850e-850w-gold-atx-power-supply-black-cp-9020296-na.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 184.99,
+        "product": "CORSAIR RMe Series RM850e Fully Modular Low-Noise ATX Power Supply Black",
+        "url": "https://www.canadacomputers.com/en/power-supplies/266815/corsair-corsair-rm850e-850w-gold-atx-power-supply-black-cp-9020296-na.html"
       }
     ],
     "rx9850": [
@@ -2628,6 +2630,12 @@
         "price": 679.98,
         "product": "AMD Ryzen 7 9850X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.6GHz boost, DDR5, PCIe 5.0, 100-100001973WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/285236/amd-ryzen-7-9850x3d-8-core-4nm-am5-104mb-cache-120w-zen-5-cpu-100-100001973wof.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 679.98,
+        "product": "AMD Ryzen 7 9850X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.6GHz boost, DDR5, PCIe 5.0, 100-100001973WOF",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/285236/amd-ryzen-7-9850x3d-8-core-4nm-am5-104mb-cache-120w-zen-5-cpu-100-100001973wof.html"
       }
     ],
     "ry7800": [
@@ -2675,6 +2683,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 519.98,
+        "product": "AMD Ryzen 7 7800X3D 8-Core/16-Thread 5nm 104MB Cache 120W ZEN 4 Processor | Socket AM5 5.0GHz boost, DDR5, PCIe 5.0, 100-100000910WOF",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/235997/amd-ryzen-7-7800x3d-8-core-16-thread-5nm-104mb-cache-120w-zen-4-cpu-100-100000910wof.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 519.98,
         "product": "AMD Ryzen 7 7800X3D 8-Core/16-Thread 5nm 104MB Cache 120W ZEN 4 Processor | Socket AM5 5.0GHz boost, DDR5, PCIe 5.0, 100-100000910WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/235997/amd-ryzen-7-7800x3d-8-core-16-thread-5nm-104mb-cache-120w-zen-4-cpu-100-100000910wof.html"
@@ -2784,6 +2798,12 @@
         "price": 519.0,
         "product": "AMD Ryzen 7 9700X 8-Core/16Thread 4nm ZEN 5 Processor | Socket AM5 3.8GHz base, 5.5GHz boost, 65W 100-100001404WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/258320/amd-ryzen-7-9700x-8-core-16thread-4nm-zen-5-cpu-100-100001404wof.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 519.0,
+        "product": "AMD Ryzen 7 9700X 8-Core/16Thread 4nm ZEN 5 Processor | Socket AM5 3.8GHz base, 5.5GHz boost, 65W 100-100001404WOF",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/258320/amd-ryzen-7-9700x-8-core-16thread-4nm-zen-5-cpu-100-100001404wof.html"
       }
     ],
     "ry9900": [
@@ -2831,6 +2851,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 799.99,
+        "product": "AMD Ryzen 9 9900X3D 12-Core/24Thread 4nm ZEN 5 Processor | 140MB Cache Socket AM5 4.4GHz base, 5.5GHz boost, 120W 100-1000001368WOF",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/267979/amd-ryzen-9-9900x3d-12-core-24thread-4nm-zen-5-cpu-100-100001368wof.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 799.99,
         "product": "AMD Ryzen 9 9900X3D 12-Core/24Thread 4nm ZEN 5 Processor | 140MB Cache Socket AM5 4.4GHz base, 5.5GHz boost, 120W 100-1000001368WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/267979/amd-ryzen-9-9900x3d-12-core-24thread-4nm-zen-5-cpu-100-100001368wof.html"
@@ -2884,6 +2910,12 @@
         "price": 999.0,
         "product": "AMD Ryzen 9 9950X3D 16-Core/32Thread 4nm ZEN 5 Processor 144MB Cache Socket AM5 4.3GHz base, 5.7GHz boost, 170W 100-100000719WOF",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/267978/amd-ryzen-9-9950x3d-16-core-32thread-4nm-zen-5-cpu-100-100000719wof.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 999.0,
+        "product": "AMD Ryzen 9 9950X3D 16-Core/32Thread 4nm ZEN 5 Processor 144MB Cache Socket AM5 4.3GHz base, 5.7GHz boost, 170W 100-100000719WOF",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/267978/amd-ryzen-9-9950x3d-16-core-32thread-4nm-zen-5-cpu-100-100000719wof.html"
       }
     ],
     "s5060": [
@@ -2931,6 +2963,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 749.99,
+        "product": "MSI GeForce RTX 5060 8G SHADOW 2X OC, GDDR7 8GB, PCI-E 5.0, 128 bit, 8-pin x 1, HDMI 2.1b x1, Display Port 2.1b x 3",
+        "url": "https://www.canadacomputers.com/en/powered-by-nvidia/272908/msi-geforce-rtx-5060-8g-shadow-2x-oc-gddr7-8gb-pci-e-5-0-128-bit-rtx-5060-8g-shadow-2x-oc.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 749.99,
         "product": "MSI GeForce RTX 5060 8G SHADOW 2X OC, GDDR7 8GB, PCI-E 5.0, 128 bit, 8-pin x 1, HDMI 2.1b x1, Display Port 2.1b x 3",
         "url": "https://www.canadacomputers.com/en/powered-by-nvidia/272908/msi-geforce-rtx-5060-8g-shadow-2x-oc-gddr7-8gb-pci-e-5-0-128-bit-rtx-5060-8g-shadow-2x-oc.html"
@@ -3152,6 +3190,12 @@
         "price": 479.99,
         "product": "Intel Core Ultra 7 265K Desktop Processor 20 cores (8P+12E), up to 5.5 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768265K",
         "url": "https://www.canadacomputers.com/en/intel-desktop-processors/263477/intel-core-ultra-7-265k-desktop-processor-20-cores-8p-12e-lga1851-bx80768265k.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 479.99,
+        "product": "Intel Core Ultra 7 265K Desktop Processor 20 cores (8P+12E), up to 5.5 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768265K",
+        "url": "https://www.canadacomputers.com/en/intel-desktop-processors/263477/intel-core-ultra-7-265k-desktop-processor-20-cores-8p-12e-lga1851-bx80768265k.html"
       }
     ],
     "ultra5": [
@@ -3255,6 +3299,12 @@
       },
       {
         "date": "2026-12-07",
+        "price": 899.99,
+        "product": "TEAMGROUP T-FORCE VULCAN 32GB (2x16GB) DDR5 6000MHz CL30 1.35V UDIMM - Desktop Memory - Black (FLBD532G6000HC30DC01)",
+        "url": "https://www.canadacomputers.com/en/desktop-memory/246328/teamgroup-t-force-vulcan-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-flbd532g6000hc30dc01.html"
+      },
+      {
+        "date": "2026-12-08",
         "price": 899.99,
         "product": "TEAMGROUP T-FORCE VULCAN 32GB (2x16GB) DDR5 6000MHz CL30 1.35V UDIMM - Desktop Memory - Black (FLBD532G6000HC30DC01)",
         "url": "https://www.canadacomputers.com/en/desktop-memory/246328/teamgroup-t-force-vulcan-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-flbd532g6000hc30dc01.html"
@@ -3364,6 +3414,12 @@
         "price": 559.99,
         "product": "ASUS ROG STRIX X870E-H GAMING WIFI7 AMD X870E-H ATX Motherboard with 16+2+1 power stages, Dynamic OC Switcher, Core Flex, DDR5 AEMP, WiFi 7, 4x M.2, PCIe® 5.0, ",
         "url": "https://www.canadacomputers.com/en/amd-motherboards/278640/asus-rog-strix-x870e-h-gaming-wifi7-amd-motherboard-rog-strix-x870e-h-gaming-wifi7.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 559.99,
+        "product": "ASUS ROG STRIX X870E-H GAMING WIFI7 AMD X870E-H ATX Motherboard with 16+2+1 power stages, Dynamic OC Switcher, Core Flex, DDR5 AEMP, WiFi 7, 4x M.2, PCIe® 5.0, ",
+        "url": "https://www.canadacomputers.com/en/amd-motherboards/278640/asus-rog-strix-x870e-h-gaming-wifi7-amd-motherboard-rog-strix-x870e-h-gaming-wifi7.html"
       }
     ],
     "z890": [
@@ -3414,15 +3470,21 @@
         "price": 329.99,
         "product": "MSI PRO Z890-S WIFI , Intel Z890 ATX LGA 1851, Supports Intel® Core™ Ultra Processors (Series 2)",
         "url": "https://www.canadacomputers.com/en/intel-motherboards/264268/msi-pro-z890-s-wifi-intel-z890-atx-lga-1851-motherboard-pro-z890-s-wifi.html"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 329.99,
+        "product": "MSI PRO Z890-S WIFI , Intel Z890 ATX LGA 1851, Supports Intel® Core™ Ultra Processors (Series 2)",
+        "url": "https://www.canadacomputers.com/en/intel-motherboards/264268/msi-pro-z890-s-wifi-intel-z890-atx-lga-1851-motherboard-pro-z890-s-wifi.html"
       }
     ]
   },
   "items": {
     "a750": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 164.99,
       "product": "MSI MAG A750GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
@@ -3433,7 +3495,7 @@
     },
     "a850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3446,9 +3508,9 @@
     },
     "ag400": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 36.99,
       "product": "DeepCool AG400 G2 PLUS CPU Air Cooler Black (R-AG400-BKNPMG2-G-1)",
@@ -3459,9 +3521,9 @@
     },
     "ag620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 79.99,
       "product": "DeepCool AK620 G2 CPU Air Cooler Black (R-AK620G2-BKNNMN-GJD)",
@@ -3472,7 +3534,7 @@
     },
     "air903": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3485,9 +3547,9 @@
     },
     "b650": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 209.99,
       "product": "GIGABYTE B650 EAGLE AX AM5 LGA 1718 AMD B650 ATX , DDR5 Triple M.2, PCIe 5.0, USB 3.2 Gen2x2 Type-C, AMD Wi-Fi 6E, Realtek GbE LAN",
@@ -3498,9 +3560,9 @@
     },
     "b760": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 164.99,
       "product": "ASUS B760M-AYW WIFI D4 II Intel B760 LGA 1700 DDR4 Micro ATX 2 Wi-Fi 6 Motherboard",
@@ -3511,7 +3573,7 @@
     },
     "b850m": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3524,9 +3586,9 @@
     },
     "b850t": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 329.99,
       "product": "ASUS TUF GAMING B850-E WIFI AMD B850 AM5 DDR5 ATX 3x M.2 Wi-Fi 6E",
@@ -3549,9 +3611,9 @@
     },
     "best9070": {
       "basis": "lowest_in_stock_variant",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 1809.99,
       "product": "SAPPHIRE PULSE AMD RADEON RX 9070 XT 16GB GDDR6  GRAPHICS CARD OC 11348-03-20G",
@@ -3562,9 +3624,9 @@
     },
     "board": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 259.99,
       "product": "GIGABYTE B850 EAGLE WIFI6E AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 3x M.2, PCIe 5.0, USB-C, WIFI6E, 1GbE LAN, EZ-Latch, 5-Year Warranty",
@@ -3575,7 +3637,7 @@
     },
     "case3500": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3588,9 +3650,9 @@
     },
     "caseframe": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 139.99,
       "product": "CORSAIR FRAME 4000D RS Window Mid Tower Black (CC-9011312-WW)",
@@ -3601,7 +3663,7 @@
     },
     "ch": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3614,7 +3676,7 @@
     },
     "cpu": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3627,9 +3689,9 @@
     },
     "ddr4": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 389.99,
       "product": "CORSAIR VENGEANCE LPX 32GB (2x16GB) DDR4 3200MHz CL16 1.35V UDIMM - Desktop Memory - Black (CMK32GX4M2E3200C16)",
@@ -3640,9 +3702,9 @@
     },
     "ddr4s": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 189.99,
       "product": "KLEVV BOLT X 16GB (2x8GB) DDR4 3200MHz CL16 1.35V UDIMM - Desktop Memory - Black (KD48GU880-32A160U)",
@@ -3653,7 +3715,7 @@
     },
     "dual620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3666,20 +3728,20 @@
     },
     "fit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 334.99,
       "product": "KLEVV FIT V 16GB (1x16GB) DDR5 5600MHz CL30 1.25V UDIMM AMD EXPO - Desktop Memory - Black (KD5AGU880-56K300K)",
       "shop": "Canada Computers",
-      "stock": "out_of_stock",
+      "stock": "in_stock",
       "track_url": "https://www.canadacomputers.com/en/desktop-memory/293191/klevv-fit-v-16gb-1x16gb-ddr5-5600mhz-cl30-udimm-kd5agu880-56k300k.html",
       "url": "https://www.canadacomputers.com/en/desktop-memory/293191/klevv-fit-v-16gb-1x16gb-ddr5-5600mhz-cl30-udimm-kd5agu880-56k300k.html"
     },
     "g5060ti": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3692,7 +3754,7 @@
     },
     "g5070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3705,7 +3767,7 @@
     },
     "g5070v": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3718,7 +3780,7 @@
     },
     "g5080": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3731,20 +3793,20 @@
     },
     "g9060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 1299.99,
       "product": "SAPPHIRE PULSE AMD RADEON RX 9060 XT GAMING OC 16GB  GDDR6 DUAL HDMI / DP GRAPHICS CARD 11350-03-20G",
       "shop": "Canada Computers",
-      "stock": "out_of_stock",
+      "stock": "in_stock",
       "track_url": "https://www.canadacomputers.com/en/powered-by-amd/273994/sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-11350-03-20g.html",
       "url": "https://www.canadacomputers.com/en/powered-by-amd/273994/sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-11350-03-20g.html"
     },
     "g9070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3757,7 +3819,7 @@
     },
     "h5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3770,9 +3832,9 @@
     },
     "i144": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 259.0,
       "product": "Intel Core i5-14400 Desktop Processor 10 Cores (6P+4E) 20MB Cache, Up to 4.7GHz, 65W, LGA1700 700 & 600 Chipset, DDR5&4, 14th Gen Boxed (BX8071514400)",
@@ -3783,9 +3845,9 @@
     },
     "i147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 539.99,
       "product": "Intel Core i7-14700K Desktop Processor 20 cores (8P+12E) 33M Cache, up to 5.6 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed B",
@@ -3796,9 +3858,9 @@
     },
     "kit": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 1499.98,
       "product": "AMD Ryzen 7 9800X3D CPU + ASUS TUF GAMING B850-E WIFI Motherboard + T-Force 32GB D5 6000MHz CL30 RAM",
@@ -3822,7 +3884,7 @@
     },
     "kit147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3835,20 +3897,20 @@
     },
     "kit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 649.98,
       "product": "AMD Ryzen 5 9600X CPU + GIGABYTE B650 EAGLE AX Motherboard + KLEVV FIT V 16GB DDR5 5600MHz CL30 RAM",
       "shop": "Canada Computers",
-      "stock": "out_of_stock",
+      "stock": "in_stock",
       "track_url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html",
       "url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html"
     },
     "kit7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3861,7 +3923,7 @@
     },
     "kit9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3887,7 +3949,7 @@
     },
     "nv3a": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3900,7 +3962,7 @@
     },
     "nv3b": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3913,7 +3975,7 @@
     },
     "pny4070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "price": 1280.99,
@@ -3925,7 +3987,7 @@
     },
     "pure1000": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -3938,9 +4000,9 @@
     },
     "ram": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 1089.99,
       "product": "G.SKILL Trident Z5 Neo RGB 32GB (2x16GB) DDR5 6000MHz CL30 1.35V UDIMM INTEL XMP,AMD EXPO - Desktop Memory - Black (F5-6000J3038F16GX2-TZ5NR)",
@@ -3951,9 +4013,9 @@
     },
     "ram64": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 1469.99,
       "product": "KLEVV CRAS V RGB 64GB (2x32GB) DDR5 6000MHz CL30 1.35V UDIMM INTEL XMP,AMD EXPO - Desktop Memory - Black (KD5BGUA80-60A300G)",
@@ -3964,9 +4026,9 @@
     },
     "rm1000x": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 264.99,
       "product": "CORSAIR RMx Series RM1000x (2024) 80+ Gold Fully Modular Low-Noise ATX Power Supply, ATX 3.1 Compatible",
@@ -3977,9 +4039,9 @@
     },
     "rme": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 184.99,
       "product": "CORSAIR RMe Series RM850e Fully Modular Low-Noise ATX Power Supply Black",
@@ -3990,9 +4052,9 @@
     },
     "rx9850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 679.98,
       "product": "AMD Ryzen 7 9850X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.6GHz boost, DDR5, PCIe 5.0, 100-100001973WOF",
@@ -4003,9 +4065,9 @@
     },
     "ry7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 519.98,
       "product": "AMD Ryzen 7 7800X3D 8-Core/16-Thread 5nm 104MB Cache 120W ZEN 4 Processor | Socket AM5 5.0GHz boost, DDR5, PCIe 5.0, 100-100000910WOF",
@@ -4016,7 +4078,7 @@
     },
     "ry9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -4029,9 +4091,9 @@
     },
     "ry9700": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 519.0,
       "product": "AMD Ryzen 7 9700X 8-Core/16Thread 4nm ZEN 5 Processor | Socket AM5 3.8GHz base, 5.5GHz boost, 65W 100-100001404WOF",
@@ -4042,9 +4104,9 @@
     },
     "ry9900": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 799.99,
       "product": "AMD Ryzen 9 9900X3D 12-Core/24Thread 4nm ZEN 5 Processor | 140MB Cache Socket AM5 4.4GHz base, 5.5GHz boost, 120W 100-1000001368WOF",
@@ -4055,9 +4117,9 @@
     },
     "ry9950": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 999.0,
       "product": "AMD Ryzen 9 9950X3D 16-Core/32Thread 4nm ZEN 5 Processor 144MB Cache Socket AM5 4.3GHz base, 5.7GHz boost, 170W 100-100000719WOF",
@@ -4068,9 +4130,9 @@
     },
     "s5060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 749.99,
       "product": "MSI GeForce RTX 5060 8G SHADOW 2X OC, GDDR7 8GB, PCI-E 5.0, 128 bit, 8-pin x 1, HDMI 2.1b x1, Display Port 2.1b x 3",
@@ -4081,7 +4143,7 @@
     },
     "sn850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -4094,7 +4156,7 @@
     },
     "ssd2": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -4107,7 +4169,7 @@
     },
     "ssd990": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -4120,9 +4182,9 @@
     },
     "ultra": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 479.99,
       "product": "Intel Core Ultra 7 265K Desktop Processor 20 cores (8P+12E), up to 5.5 GHz, 125W, unlocked, LGA1851 800 chipset, PCIe 5&4, DDR5, Series 2 Boxed BX80768265K",
@@ -4133,7 +4195,7 @@
     },
     "ultra5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -4146,9 +4208,9 @@
     },
     "vulcan": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 899.99,
       "product": "TEAMGROUP T-FORCE VULCAN 32GB (2x16GB) DDR5 6000MHz CL30 1.35V UDIMM - Desktop Memory - Black (FLBD532G6000HC30DC01)",
@@ -4159,7 +4221,7 @@
     },
     "win": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-08T05:06:36Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
       "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -4172,9 +4234,9 @@
     },
     "x870": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 559.99,
       "product": "ASUS ROG STRIX X870E-H GAMING WIFI7 AMD X870E-H ATX Motherboard with 16+2+1 power stages, Dynamic OC Switcher, Core Flex, DDR5 AEMP, WiFi 7, 4x M.2, PCIe® 5.0, ",
@@ -4185,9 +4247,9 @@
     },
     "z890": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-07T15:30:20Z",
+      "checked_at": "2026-12-08T18:36:52Z",
       "currency": "CAD",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 329.99,
       "product": "MSI PRO Z890-S WIFI , Intel Z890 ATX LGA 1851, Supports Intel® Core™ Ultra Processors (Series 2)",
@@ -4197,12 +4259,12 @@
       "url": "https://www.canadacomputers.com/en/intel-motherboards/264268/msi-pro-z890-s-wifi-intel-z890-atx-lga-1851-motherboard-pro-z890-s-wifi.html"
     }
   },
-  "last_run_at": "2026-12-08T05:06:36Z",
-  "last_successful_run_at": "2026-12-08T05:06:36Z",
+  "last_run_at": "2026-12-08T18:36:52Z",
+  "last_successful_run_at": "2026-12-08T18:36:52Z",
   "run_summary": {
     "attempted": 62,
-    "failed": 33,
-    "successful": 29
+    "failed": 5,
+    "successful": 57
   },
   "schema": "canbuild-live.v1"
 }
