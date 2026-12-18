@@ -1,23 +1,23 @@
 {
   "failures": {
     "best4070": {
-      "last_failure_at": "2026-12-18T12:53:29Z",
+      "last_failure_at": "2026-12-18T18:58:38Z",
       "reason": "403 Client Error: Forbidden for url: https://www.newegg.ca/p/pl?N=100007708+601432392"
     },
+    "best5070": {
+      "last_failure_at": "2026-12-18T18:58:38Z",
+      "reason": "No qualifying direct retailer quote"
+    },
     "c4000": {
-      "last_failure_at": "2026-12-18T12:53:29Z",
+      "last_failure_at": "2026-12-18T18:58:38Z",
       "reason": "Product title missing; refusing unsafe price extraction"
     },
-    "kit147": {
-      "last_failure_at": "2026-12-18T12:53:29Z",
-      "reason": "Suspicious price jump 709.97 -> 79.99; keeping earlier observation"
-    },
-    "kit16": {
-      "last_failure_at": "2026-12-18T12:53:29Z",
-      "reason": "Suspicious price jump 649.98 -> 79.99; keeping earlier observation"
+    "kit144": {
+      "last_failure_at": "2026-12-18T18:58:38Z",
+      "reason": "Suspicious price jump 79.99 -> 599.99; keeping earlier observation"
     },
     "mlg": {
-      "last_failure_at": "2026-12-18T12:53:29Z",
+      "last_failure_at": "2026-12-18T18:58:38Z",
       "reason": "404 Client Error: Not Found for url: https://www.memoryexpress.com/Products/MX00135516"
     }
   },
@@ -133,7 +133,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 164.99,
+        "price": 129.99,
         "product": "MSI MAG A750GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
         "url": "https://www.canadacomputers.com/en/power-supplies/241562/msi-mag-a750gl-pcie5-fully-modular-compact-80-gold-power-supply-mag-a750gl-pcie5.html"
       }
@@ -249,7 +249,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 194.99,
+        "price": 144.99,
         "product": "MSI MAG A850GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
         "url": "https://www.canadacomputers.com/en/power-supplies/241559/msi-mag-a850gl-pcie5-fully-modular-compact-80-gold-power-supply-mag-a850gl-pcie5.html"
       }
@@ -3726,6 +3726,12 @@
         "price": 709.97,
         "product": "Intel Core i7-14700K CPU + ASUS B760M-AYW WIFI D4 II Motherboard + Corsair 32GB D4 3200MHz RAM",
         "url": "https://www.canadacomputers.com/en/cpu/295675/intel-core-i7-14700k-cpu-asus-b760m-ayw-wifi-d4-ii-motherboard-corsair-32gb-d4-3200mhz-ram.html"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 599.99,
+        "product": "Canada Computers",
+        "url": "https://www.canadacomputers.com/en/cpu/295675/intel-core-i7-14700k-cpu-asus-b760m-ayw-wifi-d4-ii-motherboard-corsair-32gb-d4-3200mhz-ram.html"
       }
     ],
     "kit16": [
@@ -3835,6 +3841,12 @@
         "date": "2026-12-17",
         "price": 649.98,
         "product": "AMD Ryzen 5 9600X CPU + GIGABYTE B650 EAGLE AX Motherboard + KLEVV FIT V 16GB DDR5 5600MHz CL30 RAM",
+        "url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 599.99,
+        "product": "Canada Computers",
         "url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html"
       }
     ],
@@ -6944,11 +6956,11 @@
   "items": {
     "a750": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 164.99,
+      "price": 129.99,
       "product": "MSI MAG A750GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -6957,11 +6969,11 @@
     },
     "a850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 194.99,
+      "price": 144.99,
       "product": "MSI MAG A850GL PCIE5, Fully Modular Compact, 80+ Gold, ATX 3.1 & PCIe 5.1 Ready, 12V-2x6 cable, 10 Year Warranty, Power Supply",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -6970,7 +6982,7 @@
     },
     "ag400": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -6983,7 +6995,7 @@
     },
     "ag620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -6996,7 +7008,7 @@
     },
     "air903": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7009,7 +7021,7 @@
     },
     "b650": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7022,7 +7034,7 @@
     },
     "b760": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7035,7 +7047,7 @@
     },
     "b850m": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7048,7 +7060,7 @@
     },
     "b850t": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7074,7 +7086,7 @@
     },
     "best9070": {
       "basis": "lowest_in_stock_variant",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7087,7 +7099,7 @@
     },
     "board": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7100,7 +7112,7 @@
     },
     "case3500": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7113,7 +7125,7 @@
     },
     "caseframe": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7126,7 +7138,7 @@
     },
     "ch": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7139,7 +7151,7 @@
     },
     "cpu": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7152,7 +7164,7 @@
     },
     "ddr4": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7165,7 +7177,7 @@
     },
     "ddr4s": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7178,7 +7190,7 @@
     },
     "dual620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7191,7 +7203,7 @@
     },
     "fit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7204,7 +7216,7 @@
     },
     "g5060ti": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7217,7 +7229,7 @@
     },
     "g5070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7230,7 +7242,7 @@
     },
     "g5070v": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7243,7 +7255,7 @@
     },
     "g5080": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7256,7 +7268,7 @@
     },
     "g9060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7269,7 +7281,7 @@
     },
     "g9070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7282,7 +7294,7 @@
     },
     "h5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7295,7 +7307,7 @@
     },
     "i144": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7308,7 +7320,7 @@
     },
     "i147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7321,7 +7333,7 @@
     },
     "kit": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7347,33 +7359,33 @@
     },
     "kit147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-17T23:40:09Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 709.97,
-      "product": "Intel Core i7-14700K CPU + ASUS B760M-AYW WIFI D4 II Motherboard + Corsair 32GB D4 3200MHz RAM",
+      "price": 599.99,
+      "product": "Canada Computers",
       "shop": "Canada Computers",
-      "stock": "out_of_stock",
+      "stock": "unknown",
       "track_url": "https://www.canadacomputers.com/en/cpu/295675/intel-core-i7-14700k-cpu-asus-b760m-ayw-wifi-d4-ii-motherboard-corsair-32gb-d4-3200mhz-ram.html",
       "url": "https://www.canadacomputers.com/en/cpu/295675/intel-core-i7-14700k-cpu-asus-b760m-ayw-wifi-d4-ii-motherboard-corsair-32gb-d4-3200mhz-ram.html"
     },
     "kit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-17T23:40:09Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 649.98,
-      "product": "AMD Ryzen 5 9600X CPU + GIGABYTE B650 EAGLE AX Motherboard + KLEVV FIT V 16GB DDR5 5600MHz CL30 RAM",
+      "price": 599.99,
+      "product": "Canada Computers",
       "shop": "Canada Computers",
-      "stock": "out_of_stock",
+      "stock": "unknown",
       "track_url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html",
       "url": "https://www.canadacomputers.com/en/amd-desktop-processors/294467/amd-ryzen-5-9600x-cpu-gigabyte-b650-eagle-ax-motherboard-klevv-fit-v-16gb-ddr5-5600mhz-cl30-ram.html"
     },
     "kit7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7386,7 +7398,7 @@
     },
     "kit9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7412,7 +7424,7 @@
     },
     "nv3a": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7425,7 +7437,7 @@
     },
     "nv3b": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7438,7 +7450,7 @@
     },
     "pny4070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "price": 1280.99,
@@ -7450,7 +7462,7 @@
     },
     "pure1000": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7463,7 +7475,7 @@
     },
     "ram": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7476,7 +7488,7 @@
     },
     "ram64": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7489,7 +7501,7 @@
     },
     "rm1000x": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7502,7 +7514,7 @@
     },
     "rme": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7515,7 +7527,7 @@
     },
     "rx9850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7528,7 +7540,7 @@
     },
     "ry7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7541,7 +7553,7 @@
     },
     "ry9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7554,7 +7566,7 @@
     },
     "ry9700": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7567,7 +7579,7 @@
     },
     "ry9900": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7580,7 +7592,7 @@
     },
     "ry9950": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7593,7 +7605,7 @@
     },
     "s5060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7606,7 +7618,7 @@
     },
     "sn850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7619,7 +7631,7 @@
     },
     "ssd2": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7632,7 +7644,7 @@
     },
     "ssd990": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7645,7 +7657,7 @@
     },
     "ultra": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7658,7 +7670,7 @@
     },
     "ultra5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7671,7 +7683,7 @@
     },
     "vulcan": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7684,7 +7696,7 @@
     },
     "win": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7697,7 +7709,7 @@
     },
     "x870": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7710,7 +7722,7 @@
     },
     "z890": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-18T12:53:29Z",
+      "checked_at": "2026-12-18T18:58:38Z",
       "currency": "CAD",
       "date": "2026-12-18",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7722,8 +7734,8 @@
       "url": "https://www.canadacomputers.com/en/intel-motherboards/264268/msi-pro-z890-s-wifi-intel-z890-atx-lga-1851-motherboard-pro-z890-s-wifi.html"
     }
   },
-  "last_run_at": "2026-12-18T12:53:29Z",
-  "last_successful_run_at": "2026-12-18T12:53:29Z",
+  "last_run_at": "2026-12-18T18:58:38Z",
+  "last_successful_run_at": "2026-12-18T18:58:38Z",
   "run_summary": {
     "attempted": 62,
     "failed": 5,
