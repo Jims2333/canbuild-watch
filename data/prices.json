@@ -1,23 +1,23 @@
 {
   "failures": {
     "best4070": {
-      "last_failure_at": "2026-12-21T15:31:51Z",
+      "last_failure_at": "2026-12-21T23:04:02Z",
       "reason": "403 Client Error: Forbidden for url: https://www.newegg.ca/p/pl?N=100007708+601432392"
     },
     "best5070": {
-      "last_failure_at": "2026-12-21T15:31:51Z",
+      "last_failure_at": "2026-12-21T23:04:02Z",
       "reason": "No qualifying direct retailer quote"
     },
     "c4000": {
-      "last_failure_at": "2026-12-21T15:31:51Z",
+      "last_failure_at": "2026-12-21T23:04:02Z",
       "reason": "Product title missing; refusing unsafe price extraction"
     },
     "kit144": {
-      "last_failure_at": "2026-12-21T15:31:51Z",
+      "last_failure_at": "2026-12-21T23:04:02Z",
       "reason": "Suspicious price jump 79.99 -> 599.99; keeping earlier observation"
     },
     "mlg": {
-      "last_failure_at": "2026-12-21T15:31:51Z",
+      "last_failure_at": "2026-12-21T23:04:02Z",
       "reason": "404 Client Error: Not Found for url: https://www.memoryexpress.com/Products/MX00135516"
     }
   },
@@ -4837,7 +4837,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 229.99,
+        "price": 199.99,
         "product": "Kingston NV3 1TB NVMe PCIe 4x4 SSD Read: 6000MB/s; Write:4000MB/s M.2 2280 Solid State Drive (SNV3S/1000G)",
         "url": "https://www.canadacomputers.com/en/desktop-laptop-internal-ssds/261114/kingston-nv3-1tb-nvme-pcie-4x4-ssd-snv3s-1000g.html"
       }
@@ -4971,7 +4971,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 429.99,
+        "price": 379.99,
         "product": "Kingston NV3 2TB NVMe PCIe 4x4 SSD Read: 6000MB/s; Write:5000MB/s M.2 2280 Solid State Drive (SNV3S/2000G)",
         "url": "https://www.canadacomputers.com/en/desktop-laptop-internal-ssds/261116/kingston-nv3-2tb-nvme-pcie-4x4-ssd-snv3s-2000g.html"
       }
@@ -7169,7 +7169,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 394.99,
+        "price": 379.99,
         "product": "Samsung 990 Evo Plus  1TB M.2 NVMe PCIe  Gen 4.0 x4 / 5.0 x2 Solid State Drive, Read:7,150 MB/s, Write 6,300 MB/s (MZ-V9S1T0B/AM)",
         "url": "https://www.canadacomputers.com/en/desktop-laptop-internal-ssds/265360/samsung-990-evo-plus-1tb-m-2-nvme-pcie-4-0-solid-state-drive-mz-v9s1t0b-am.html"
       }
@@ -7982,7 +7982,7 @@
   "items": {
     "a750": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -7995,7 +7995,7 @@
     },
     "a850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8008,7 +8008,7 @@
     },
     "ag400": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8021,7 +8021,7 @@
     },
     "ag620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8034,7 +8034,7 @@
     },
     "air903": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8047,7 +8047,7 @@
     },
     "b650": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8060,7 +8060,7 @@
     },
     "b760": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8073,7 +8073,7 @@
     },
     "b850m": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8086,7 +8086,7 @@
     },
     "b850t": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8112,7 +8112,7 @@
     },
     "best9070": {
       "basis": "lowest_in_stock_variant",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8125,7 +8125,7 @@
     },
     "board": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8138,7 +8138,7 @@
     },
     "case3500": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8151,7 +8151,7 @@
     },
     "caseframe": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8164,7 +8164,7 @@
     },
     "ch": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8177,7 +8177,7 @@
     },
     "cpu": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8190,7 +8190,7 @@
     },
     "ddr4": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8203,7 +8203,7 @@
     },
     "ddr4s": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8216,7 +8216,7 @@
     },
     "dual620": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8229,7 +8229,7 @@
     },
     "fit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8242,7 +8242,7 @@
     },
     "g5060ti": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8255,7 +8255,7 @@
     },
     "g5070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8268,7 +8268,7 @@
     },
     "g5070v": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8281,7 +8281,7 @@
     },
     "g5080": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8294,7 +8294,7 @@
     },
     "g9060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8307,7 +8307,7 @@
     },
     "g9070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8320,7 +8320,7 @@
     },
     "h5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8333,7 +8333,7 @@
     },
     "i144": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8346,20 +8346,20 @@
     },
     "i147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 539.99,
       "product": "Intel Core i7-14700K Desktop Processor 20 cores (8P+12E) 33M Cache, up to 5.6 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed B",
       "shop": "Canada Computers",
-      "stock": "in_stock",
+      "stock": "out_of_stock",
       "track_url": "https://www.canadacomputers.com/en/intel-desktop-processors/244465/intel-core-i7-14700k-desktop-processor-20-cores-8p-12e-lga1700-bx8071514700k.html",
       "url": "https://www.canadacomputers.com/en/intel-desktop-processors/244465/intel-core-i7-14700k-desktop-processor-20-cores-8p-12e-lga1700-bx8071514700k.html"
     },
     "kit": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8385,20 +8385,20 @@
     },
     "kit147": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
       "price": 699.97,
       "product": "Intel Core i7-14700K CPU + ASUS B760M-AYW WIFI D4 II Motherboard + Corsair 32GB D4 3200MHz RAM",
       "shop": "Canada Computers",
-      "stock": "in_stock",
+      "stock": "out_of_stock",
       "track_url": "https://www.canadacomputers.com/en/cpu/295675/intel-core-i7-14700k-cpu-asus-b760m-ayw-wifi-d4-ii-motherboard-corsair-32gb-d4-3200mhz-ram.html",
       "url": "https://www.canadacomputers.com/en/cpu/295675/intel-core-i7-14700k-cpu-asus-b760m-ayw-wifi-d4-ii-motherboard-corsair-32gb-d4-3200mhz-ram.html"
     },
     "kit16": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8411,7 +8411,7 @@
     },
     "kit7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8424,7 +8424,7 @@
     },
     "kit9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8450,11 +8450,11 @@
     },
     "nv3a": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 229.99,
+      "price": 199.99,
       "product": "Kingston NV3 1TB NVMe PCIe 4x4 SSD Read: 6000MB/s; Write:4000MB/s M.2 2280 Solid State Drive (SNV3S/1000G)",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -8463,11 +8463,11 @@
     },
     "nv3b": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 429.99,
+      "price": 379.99,
       "product": "Kingston NV3 2TB NVMe PCIe 4x4 SSD Read: 6000MB/s; Write:5000MB/s M.2 2280 Solid State Drive (SNV3S/2000G)",
       "shop": "Canada Computers",
       "stock": "in_stock",
@@ -8476,7 +8476,7 @@
     },
     "pny4070": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "price": 1280.99,
@@ -8488,7 +8488,7 @@
     },
     "pure1000": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8501,7 +8501,7 @@
     },
     "ram": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8514,7 +8514,7 @@
     },
     "ram64": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8527,7 +8527,7 @@
     },
     "rm1000x": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8540,7 +8540,7 @@
     },
     "rme": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8553,7 +8553,7 @@
     },
     "rx9850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8566,7 +8566,7 @@
     },
     "ry7800": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8579,7 +8579,7 @@
     },
     "ry9600": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8592,7 +8592,7 @@
     },
     "ry9700": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8605,7 +8605,7 @@
     },
     "ry9900": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8618,7 +8618,7 @@
     },
     "ry9950": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8631,7 +8631,7 @@
     },
     "s5060": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8644,7 +8644,7 @@
     },
     "sn850": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8657,7 +8657,7 @@
     },
     "ssd2": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8670,11 +8670,11 @@
     },
     "ssd990": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
-      "price": 394.99,
+      "price": 379.99,
       "product": "Samsung 990 Evo Plus  1TB M.2 NVMe PCIe  Gen 4.0 x4 / 5.0 x2 Solid State Drive, Read:7,150 MB/s, Write 6,300 MB/s (MZ-V9S1T0B/AM)",
       "shop": "Canada Computers",
       "stock": "out_of_stock",
@@ -8683,7 +8683,7 @@
     },
     "ultra": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8696,7 +8696,7 @@
     },
     "ultra5": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8709,7 +8709,7 @@
     },
     "vulcan": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8722,7 +8722,7 @@
     },
     "win": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8735,7 +8735,7 @@
     },
     "x870": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8748,7 +8748,7 @@
     },
     "z890": {
       "basis": "exact_sku",
-      "checked_at": "2026-12-21T15:31:51Z",
+      "checked_at": "2026-12-21T23:04:02Z",
       "currency": "CAD",
       "date": "2026-12-21",
       "note": "Retailer observation. Check current stock and local delivery on the product page.",
@@ -8760,8 +8760,8 @@
       "url": "https://www.canadacomputers.com/en/intel-motherboards/264268/msi-pro-z890-s-wifi-intel-z890-atx-lga-1851-motherboard-pro-z890-s-wifi.html"
     }
   },
-  "last_run_at": "2026-12-21T15:31:51Z",
-  "last_successful_run_at": "2026-12-21T15:31:51Z",
+  "last_run_at": "2026-12-21T23:04:02Z",
+  "last_successful_run_at": "2026-12-21T23:04:02Z",
   "run_summary": {
     "attempted": 62,
     "failed": 5,
