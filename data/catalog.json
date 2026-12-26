@@ -9,7 +9,7 @@
     "PSU": "PSU returned only 0 unique products; keeping previous data; retained previous 100",
     "SSD": "SSD returned only 0 unique products; keeping previous data; retained previous 100"
   },
-  "generated_at": "2026-12-26T18:54:20Z",
+  "generated_at": "2026-12-26T23:43:07Z",
   "parts": {
     "cc_gpu_108604": {
       "brand": "ASUS",
